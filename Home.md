@@ -1,5 +1,7 @@
 # Home
 
+> Yet another wheel of Weixin (╯‵д′)╯︵┻━┻
+
 ## Introduction
 
 Hello and thank you for taking a look in wxpay-sdk, presented by [@cuter44](https://github.com/cuter44/) and [@scau-sidc](https://github.com/scau-sidc/).  
@@ -11,10 +13,10 @@ Notice that project does not provide full-feature module, e.g. forward-raffle, e
 
 ## Feature
 
-* Mininum configuration: Only one configuration file needed.  
+* Mininum configuration: Only one configuration file needed.
 * Extendable: if you adapt the source...
-* Multi-account support: It is designed to do that, native support for multi-account handling in a same web-app.  
-* Simple & swift: All functions are performed in req-resp mode, only few LOC to complete a command.  
+* Multi-account support: It is designed to do that, native support for multi-account handling in a same web-app.
+* Simple & swift: All functions are performed in req-resp mode, only few LOC to complete a command.
 * Fully documented: Errr, we promise that.
 
 * 轻量配置: 只有一个配置文件, 而且非常少配置项.
