@@ -9,7 +9,8 @@ This project provide low-level encapuslation of Weixin(a.k.a WeChat) API for Jav
 Notice that project does not provide full-feature module, e.g. forward-raffle, e-retail, customer-serving, etc. You are able to compose those using this sdk, or pay someone to develop such art work for you.
 
 感谢使用 wxpay-sdk, [@cuter44](https://github.com/cuter44/) & [@scau-sidc](https://github.com/scau-sidc/) 提  供   
-此项目为微信 API 提供底层封装, 以便在其上快捷地开发完整功能. 这是个微信的 **新** 轮子, 我们会逐步完善它以覆盖所有的 API...嗯, 它 **现在还没有** 覆盖全部 API .
+此项目为微信 API 提供底层封装, 以便在其上快捷地开发完整功能. 这是个微信的 **新** 轮子, 我们会逐步完善它以覆盖所有的 API...嗯, 它 **现在还没有** 覆盖全部 API .  
+这个项目不提供完整功能模块(比如转发抽奖, 线上零售, 客户服务)的封装, 您可以利用这个 SDK 自行设计和实现这些功能, 或者聘请专业人员来满足您的需求.
 
 ## Feature
 
@@ -29,6 +30,6 @@ Notice that project does not provide full-feature module, e.g. forward-raffle, e
 
 Not yet written.
 
-[en]()
-[zh_cn]()
-[ja_jp]()
+[en]() | 
+[zh_cn]() |
+[ja_jp]() | 
