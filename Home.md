@@ -28,4 +28,8 @@ Notice that project does not provide full-feature module, e.g. forward-raffle, e
 
 ## Table of Content
 
-[[_TOC]]
+Not yet written.
+
+[en]() | 
+[zh_cn]() |
+[ja_jp]() | 
