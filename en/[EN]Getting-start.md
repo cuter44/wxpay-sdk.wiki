@@ -5,19 +5,19 @@ Some APIs requires Internet IP for callback, some even requires domain. For deta
 
 ## Setup for single-account
 
-1. Accquire source  
-   Owe to the damn GFW, we can not upload binary distributions to Github. Thus you need to compile from source on your own.
-   Releases can be found on https://github.com/cuter44/wxpay-sdk/. While we wrote this line, we are working on 0.4. As [semantic versioning](http://semver.org/) defined, 0.x means changing exposed interfaces. And, 0.4 is backward incompatiable with 0.3 (which is already trial for months). Codebase of version 0.3 is no longer maintained and supported, so do not download.
+1. Acquire source  
+   Owe to the damn GFW, we can not upload binary distributions to Github. Thus you need to compile from source on your own.  
+   Releases can be found on https://github.com/cuter44/wxpay-sdk/releases . By this time, only latest version is maintained, so please never use a dated one.
 
-2. Compile  
+2. Build  
    Along with source, we provide a `build.xml` used by Apache Ant. So you need to install Ant for corresponding OS.  
-   Just take up your console and execute `ant jar` will get almost everything done(you will be properly warned missing dirs, just create them as prompt). A `wxsdk-x.y.z.jar` will be produced in the project home.
+   Just take up your console and execute `ant jar` will get almost everything done(you will be properly warned missing dirs, just create them as prompt). A `wxpay-sdk-x.y.z.jar` will be produced in the project home.
 
 3. Config and apply  
-   Add the `wxsdk-x.y.z.jar` to your target project's classpath.  
+   Add the `wxpay-sdk-x.y.z.jar` to your target project's classpath.  
    There are some dependencies provided in the `lib/`, add them to your classpath as well.
 
-   Then you need to prepare configuraion. Open `doc/wxpay.properties.sample`, follow the comments in-file to fill all parameter you got from mp.weixin. Save it as `wxpay.properties` and also add to your classpath.
+   Then you need to prepare configuraion. Open `doc/wxpay.properties.sample` (required by wxmp, wxmsg, wxpay), follow the comments in-file to fill all parameter you got from mp.weixin. Save it as `wxpay.properties` and also add to your classpath. It is also true to `doc/wxcp.properties.sample` (required by wxcp).
 
    Wxpay-sdk requires certificates to work on SSL. One is wx's server root CA(`GeoTrustGlobalCA.crt`), which is already packed in the jar file. Another is your private certificates, which is issued by wx when you apply for pay service. It is needed only if you are using refund API.
 
@@ -36,10 +36,11 @@ We have provided sample code for developers. It requires a demo build if you wan
    Fill config file as mentioned above. Then save as `src/wxpay.properties`.
    If you want to play refund demo, also propare your private certificate in `src/`.
 
-3. Compile  
+3. Build  
    Need Ant, but execute `ant build-web` instead. Binary are compiled into `web/WEB-INF/classes`
 
 4. Deploy
    You now get a JSP webapp in `web/`. And you should also noticed there are several `demo-*.jsp`. Deploy as JSP and view those pages.
 
 
+> Ant alerts directory not found on the first build, manually mkdir it.  

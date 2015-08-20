@@ -20,16 +20,27 @@ Notice that project does not provide full-feature module, e.g. forward-raffle, e
 * Simple & swift: All functions are performed in req-resp mode, only few LOC to complete a command.
 * Fully documented: Errr, we promise that.
 
-* 轻量配置: 只有一个配置文件, 而且非常少配置项.
-* 可扩展: 只要你愿意读源代码...
+* 轻量配置: <del>只有一个配置文件</del>现在是两个, 算上企业号的话, 而且非常少配置项.
+* 可扩展: 只要您愿意读源代码...
 * 多帐号: 原生支持在一个 web-app 里支持多个公众号.
 * 多快好省: 谁用谁知道!
 * 文档: 自带吐槽而且很萌(重点错)
 
 ## Table of Content
 
-Not yet written.
+[en]([EN]Table-of-content.md) | 
+[zh-cn]([CN]Table-of-content.md) |
+[ja-jp]([JP]Table-of-content.md) | 
 
-[en]() | 
-[zh_cn]() |
-[ja_jp]() | 
+## Kind Warnings
+
+Wxpay-sdk (including all modules in repo) is still in development. It changes rapidly. It means your version is NOT Long-Term-Maintained. Once a version is dated, it will no longer receives any bugfix or patch.  
+Another stuff is, in most time, this project is maintained by ONE person(@cuter44). If he is dead, this project is dead (if no one takes place).
+
+wxpay-sdk (以及其子模块 wxmp, wxcp, wxmsg) 仍处于开发阶段, API 以及完成度时刻都在变更. 因此目前我们只能维护一个 codebase. 一旦有新版本号发布, 之前的版本号便不再更新, 也不会收到任何补丁. 使用这个库你将可能付出教繁重的维护代价.  
+另外, 虽然自称"我们", 但大多数时间这个项目只由一个人(@cuter44)在业余时间维护. 如果我领便当了, 那么...
+
+## Javadoc
+
+1. Available on https://cuter44.github.io/wxpay-sdk/javadoc/ , but not seriously updated.
+2. Self-helping: `ant javadoc` after you acquired the source.
