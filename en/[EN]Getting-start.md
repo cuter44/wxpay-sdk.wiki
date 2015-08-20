@@ -1,5 +1,7 @@
 # Getting Start
 
+[Top]([EN]Table-of-content) | [en]([EN]Getting-start) | [zh-cn]([CN]Getting-start) | [ja-jp]([JP]Getting-start)
+
 Here are instructions for getting things work. To attempt this, you should at least attained a subscribe-account which can be registered via https://mp.weixin.qq.com/. A verified account is perfered, as there are tons of limitations for an unverified.  
 Some APIs requires Internet IP for callback, some even requires domain. For detailed information, please head to the [original offical wiki](https://mp.weixin.qq.com/). They are out of topic here.
 

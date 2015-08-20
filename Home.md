@@ -28,9 +28,9 @@ Notice that project does not provide full-feature module, e.g. forward-raffle, e
 
 ## Table of Content
 
-[en]([EN]Table-of-content.md) | 
-[zh-cn]([CN]Table-of-content.md) |
-[ja-jp]([JP]Table-of-content.md) | 
+[en]([EN]Table-of-content) | 
+[zh-cn]([CN]Table-of-content) |
+[ja-jp]([JP]Table-of-content) | 
 
 ## Kind Warnings
 
@@ -40,7 +40,10 @@ Another stuff is, in most time, this project is maintained by ONE person(@cuter4
 wxpay-sdk (以及其子模块 wxmp, wxcp, wxmsg) 仍处于开发阶段, API 以及完成度时刻都在变更. 因此目前我们只能维护一个 codebase. 一旦有新版本号发布, 之前的版本号便不再更新, 也不会收到任何补丁. 使用这个库你将可能付出教繁重的维护代价.  
 另外, 虽然自称"我们", 但大多数时间这个项目只由一个人(@cuter44)在业余时间维护. 如果我领便当了, 那么...
 
-## Javadoc
+## Support
 
-1. Available on https://cuter44.github.io/wxpay-sdk/javadoc/ , but not seriously updated.
-2. Self-helping: `ant javadoc` after you acquired the source.
+1. If you are looking for javadoc: https://cuter44.github.io/wxpay-sdk/javadoc/ , but not seriously updated.
+2. ... so you can help yourself: `ant javadoc` after you acquired the source.
+3. If you're talky: [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cuter44/wxpay-sdk)
+4. Issues or pull requests: I am always with my eyes on Github. 
+5. If you are really on an emergency: okay, send me mail. Be aware to write longer, or it is probably junk-filtered.
