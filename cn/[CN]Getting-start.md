@@ -1,5 +1,10 @@
 # 首先, 您要有一个...
 
+[Top]([EN]Table-of-content)
+ | [en]([EN]Getting-start) 
+ | [zh-cn]([CN]Getting-start) 
+ | [ja-jp]([JP]Getting-start)
+
 首先您要有一个公众号, 最好是已经认证的. 您能用多少功能取决于您的公众号类型, 这个sdk并不能改变这个现实.  
 然后您要有一个主机, 最好还能绑定一个域名. 某些功能(具体体现就是demos)只能在达成这些条件时才能运作, 即便是我也不能改变这个现实.  
 
