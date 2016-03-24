@@ -31,7 +31,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
 
 ## wxmp/微信公众号功能
 
-2016-03-25: 微信更新了其wiki系统, 以下列出的微信官方文档链接可能
+2016-03-25: 微信更新了其wiki系统, 以下列出的微信官方文档链接可能已经失效.
 
 #### 获取接口调用凭据
 
@@ -40,7 +40,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
 
 #### 发送消息
 
-  * 被动回复消息 [wxdoc↗](http://mp.weixin.qq.com/wiki/1/70a29afed17f56d537c833f89be979c9.html) 参见 [wxmsg/微信消息](#wxmsg/微信消息)
+  * 被动回复消息 [wxdoc↗](http://mp.weixin.qq.com/wiki/1/70a29afed17f56d537c833f89be979c9.html) 参见 [wxmsg/微信消息](#wxmsg微信消息)
   * 客服接口 [wxdoc↗](http://mp.weixin.qq.com/wiki/1/70a29afed17f56d537c833f89be979c9.html)
     * 客服帐号管理 
       * 添加客服帐号 not-yet
@@ -91,7 +91,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
     * 获取用户基本信息 [javadoc↗](http://cuter44.github.io/wxpay-sdk/javadoc/0.6.5.0-dev/com/github/cuter44/wxmp/reqs/UserInfo.html) [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmp/reqs/UserInfo.java) 
     * 批量获取用户基本信息 not-yet
   * 获取用户列表 [wxdoc↗](http://mp.weixin.qq.com/wiki/0/d0e07720fc711c02a3eab6ec33054804.html) not-yet
-  * 获取用户地理位置 [wxdoc↗](http://mp.weixin.qq.com/wiki/8/1b86529d05db9f960e48c3c7ca5be288.html) 参见 [wxmsg/微信消息](#wxmsg/微信消息)
+  * 获取用户地理位置 [wxdoc↗](http://mp.weixin.qq.com/wiki/8/1b86529d05db9f960e48c3c7ca5be288.html) 参见 [wxmsg/微信消息](#wxmsg微信消息)
   * 网页授权获取用户基本信息 [wxdoc↗](http://mp.weixin.qq.com/wiki/17/c0f37d5704f0b64713d5d2c37b468d75.html) 
     * OAuth2 Authorize [javadoc↗](http://cuter44.github.io/wxpay-sdk/javadoc/0.6.5.0-dev/com/github/cuter44/wxmp/reqs/Oauth2Authorize.html) [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmp/reqs/Oauth2Authorize.java) 
     * OAuth2 Access Token [javadoc↗](http://cuter44.github.io/wxpay-sdk/javadoc/0.6.5.0-dev/com/github/cuter44/wxmp/reqs/SnsOAuthAccessToken.html) [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmp/reqs/SnsOAuthAccessToken.java) 
@@ -114,7 +114,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
     * 创建二维码ticket [javadoc↗](http://cuter44.github.io/wxpay-sdk/javadoc/0.6.5.0-dev/com/github/cuter44/wxmp/reqs/QrcodeCreate.html) [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmp/reqs/QrcodeCreate.java)  [demo](https://github.com/cuter44/wxpay-sdk/blob/master/web/demo-qrcode-create.jsp)
     * 通过ticket换取二维码 [javadoc↗](http://cuter44.github.io/wxpay-sdk/javadoc/0.6.5.0-dev/com/github/cuter44/wxmp/reqs/Showqrcode.html) [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmp/reqs/Showqrcode.java)   
   * 长链接转短链接接口 [wxdoc↗](http://mp.weixin.qq.com/wiki/10/165c9b15eddcfbd8699ac12b0bd89ae6.html) not-yet
-  * 微信认证事件推送 [wxdoc↗](http://mp.weixin.qq.com/wiki/1/7f81dec16b801b34629091094c099439.html) 参见 [wxmsg/微信消息](#wxmsg/微信消息)
+  * 微信认证事件推送 [wxdoc↗](http://mp.weixin.qq.com/wiki/1/7f81dec16b801b34629091094c099439.html) 参见 [wxmsg/微信消息](#wxmsg微信消息)
   
 #### 数据统计接口 
   
@@ -124,8 +124,6 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
   
   * JS-API Ticket [wxdoc↗](http://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html#.E9.99.84.E5.BD.951-JS-SDK.E4.BD.BF.E7.94.A8.E6.9D.83.E9.99.90.E7.AD.BE.E5.90.8D.E7.AE.97.E6.B3.95) [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmp/reqs/JSSDKGetticket.java)
   
-  All not yet supported.
-
 #### 微信小店接口
 
   All not yet supported.
@@ -149,7 +147,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
 #### 多客服功能
 
   All not yet supported.
-  For event type support, refer to [wxmsg/微信消息](#wxmsg/微信消息)
+  For event type support, refer to [wxmsg/微信消息](#wxmsg微信消息)
 
 #### 摇一摇周边
 
@@ -177,7 +175,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
   * link MsgLink [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmsg/msg/MsgLink.java)
   * event EventBase [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmsg/msg/EventBase.java)
 
-  Besides these, unrecognized msgs will fall into the artificial category: 
+Besides these, unrecognized msgs will fall into the artificial category: 
 
   * UNKNOWN MsgBase [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmsg/msg/MsgBase.java)
 
@@ -192,7 +190,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
   * CLICK EventClick [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmsg/msg/EventClick.java)
   * VIEW EventView [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmsg/msg/EventView.java)
 
-  Besides these, unrecognized events (including those mentioned in wxmp/微信公众号功能) will fall into the artificial category: 
+Besides these, unrecognized events (including those mentioned in wxmp/微信公众号功能) will fall into the artificial category: 
 
   * UNKNOWN MsgBase [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxmsg/msg/EventBase.java)
 
@@ -214,7 +212,7 @@ So it is very very appericated to submit a feature patch/PR. Or if you really wa
 
 ## wxcp/企业号功能
 
-  Currently only few API is supported:
+  Currently only few APIs are supported:
 
 #### 建立连接
 
