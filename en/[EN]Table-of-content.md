@@ -5,3 +5,4 @@
 * [Getting start]([EN]Getting-start)
 * [Basic procedure]([EN]Basic-procedure)
 * [Featured APIs]([EN]Featured-APIs)
+* [FAQ]([EN]FAQ)
