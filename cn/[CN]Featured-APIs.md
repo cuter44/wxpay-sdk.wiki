@@ -220,7 +220,7 @@ Besides these, unrecognized events (including those mentioned in wxmp/微信公�
 
 #### 身份验证接口
 
-  * OAuth 验证接口 [wxdoc↗](http://qydev.weixin.qq.com/wiki/index.php?title=%E4%B8%BB%E5%8A%A8%E8%B0%83%E7%94%A8) [demo](https://github.com/cuter44/wxpay-sdk/blob/master/web/demo-userid-openid.jsp)
+  * OAuth 验证接口 [wxdoc↗](http://qydev.weixin.qq.com/wiki/index.php?title=OAuth%E9%AA%8C%E8%AF%81%E6%8E%A5%E5%8F%A3) [demo](https://github.com/cuter44/wxpay-sdk/blob/master/web/demo-userid-openid.jsp)
     * 企业获取code [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxcp/reqs/Oauth2Authorize.java)
     * 根据code获取成员信息 [src](https://github.com/cuter44/wxpay-sdk/blob/master/src/com/github/cuter44/wxcp/reqs/Getuserinfo.java)
   * Userid与openid互换接口 [wxdoc↗](http://qydev.weixin.qq.com/wiki/index.php?title=Userid%E4%B8%8Eopenid%E4%BA%92%E6%8D%A2%E6%8E%A5%E5%8F%A3)

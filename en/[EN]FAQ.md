@@ -12,7 +12,7 @@ In recognition of our curious friends.
 
   ISSUE #10 asked this question.  
   Besides, [Featured APIs]([EN]Featured-APIs) includes a working demo , you may want to compare it with your implemention.  
-  Besides, there are more slient failure which mostly results from config error on mp.weixin. You may need to head for the offical docs in such case.  
+  Besides, there are more slient failure which mostly results from config error on Media Publicity Console(MPC, https://mp.weixin.qq.com/ ). You may need to head for the offical docs in such case.  
 
 
 #### Is there a corporation pay feature?
